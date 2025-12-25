@@ -1,0 +1,2 @@
+# Giftlottery
+ระบบจับฉลากของขวัญและโปรแกรม (Software/License)
